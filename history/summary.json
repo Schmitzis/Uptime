@@ -26,7 +26,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/galaxy.ansible.com.ico",
     "slug": "ansible-galaxy-api",
     "status": "down",
-    "uptime": "27.79%",
+    "uptime": "27.78%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -37,7 +37,7 @@
     "timeMonth": 899,
     "timeYear": 1245,
     "dailyMinutesDown": {
-      "2026-12-01": 677,
+      "2026-12-01": 869,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
