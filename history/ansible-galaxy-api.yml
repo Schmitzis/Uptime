@@ -1,7 +1,7 @@
 url: https://galaxy.ansible.com/api/v2/
-status: degraded
+status: down
 code: 404
-responseTime: 3302
-lastUpdated: 2026-12-23T09:13:17.314Z
+responseTime: 81
+lastUpdated: 2026-12-23T21:38:33.777Z
 startTime: 2022-07-11T10:35:37.000Z
 generator: Upptime <https://github.com/upptime/upptime>
