@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.93%",
     "time": 505,
-    "timeDay": 593,
-    "timeWeek": 496,
-    "timeMonth": 515,
+    "timeDay": 382,
+    "timeWeek": 481,
+    "timeMonth": 509,
     "timeYear": 506,
     "dailyMinutesDown": {
       "2026-02-20": 73,
@@ -26,18 +26,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/galaxy.ansible.com.ico",
     "slug": "ansible-galaxy-api",
     "status": "down",
-    "uptime": "27.35%",
+    "uptime": "27.33%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 1200,
-    "timeDay": 307,
-    "timeWeek": 815,
-    "timeMonth": 770,
+    "timeDay": 38,
+    "timeWeek": 809,
+    "timeMonth": 784,
     "timeYear": 1239,
     "dailyMinutesDown": {
-      "2026-12-27": 270,
+      "2026-12-28": 296,
+      "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -400,8 +401,7 @@
       "2026-01-01": 1440,
       "2025-12-31": 1440,
       "2025-12-30": 1440,
-      "2025-12-29": 1440,
-      "2025-12-28": 1440
+      "2025-12-29": 1440
     }
   },
   {
@@ -416,10 +416,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 362,
-    "timeDay": 312,
-    "timeWeek": 237,
-    "timeMonth": 285,
-    "timeYear": 338,
+    "timeDay": 251,
+    "timeWeek": 232,
+    "timeMonth": 273,
+    "timeYear": 337,
     "dailyMinutesDown": {
       "2026-04-16": 94
     }
@@ -436,9 +436,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.83%",
     "time": 725,
-    "timeDay": 916,
-    "timeWeek": 648,
-    "timeMonth": 650,
+    "timeDay": 485,
+    "timeWeek": 637,
+    "timeMonth": 644,
     "timeYear": 681,
     "dailyMinutesDown": {
       "2026-01-14": 82,
